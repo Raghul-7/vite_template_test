@@ -4,6 +4,7 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  SECRETS_SCAN_OMIT_KEYS = "VITE_AANSWER_HOST,VITE_AANSWER_WIDGET_KEY"
 
 [[redirects]]
   from = "/*"
