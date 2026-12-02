@@ -6,7 +6,7 @@ import { AanswerProvider } from '@aanswer/react'
 
 const widgetKey =
   import.meta.env.VITE_AANSWER_WIDGET_KEY ||
-  'cwk_4051e97292c3d3aa1a2cc3c035c69828ab2b9e19abf7f764'
+  'cwk_ae970578cf8a231c85a9d90a3da9085a6148d6a55ec35ca3'
 const host = import.meta.env.VITE_AANSWER_HOST || 'https://ast.re.cx'
 
 if (!widgetKey && import.meta.env.DEV) {
